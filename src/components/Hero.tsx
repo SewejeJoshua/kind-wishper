@@ -12,7 +12,7 @@ const Hero = () => {
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[55px] 
                          font-bold leading-snug 
-                         max-w-xl mx-auto lg:mx-0">
+                         max-w-xl mx-auto lg:-mx-10">
             Your Space for <br />
             Anonymous Kind <br />
             Messages & <br />
@@ -20,7 +20,7 @@ const Hero = () => {
           </h1>
 
           <p className="text-sm sm:text-base md:text-lg 
-                        mt-6 max-w-md mx-auto lg:mx-0">
+                        mt-6 max-w-md mx-auto lg:-mx-10">
             Receive anonymous birthday wishes and kind messages
             through your personal link and communities, from people
             who care, shared in a safe space.
@@ -40,7 +40,7 @@ const Hero = () => {
                              px-6 py-3 
                              rounded-full 
                              font-medium
-                             lg:mt-10
+                             lg:mt-10 lg:-mx-10
                              hover:scale-105 transition">
             Get Your Message Link
           </button>

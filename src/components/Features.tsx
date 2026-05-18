@@ -7,7 +7,7 @@ import FrameFiveTwo from "../assets/images/frame52.png";
 const Features = () => {
         return (
             <div className="">
-                <div className="mt-16 px-4 sm:px-6 lg:px-10 max-w-6xl mx-auto">
+                <div className="mt-16 px-4 sm:px-6 lg:px-10 lg:mx-3 max-w-6xl mx-auto">
 
                     <p 
                         className="font-bold text-2xl sm:text-3xl md:text-4xl lg:text-6xl 
@@ -33,7 +33,7 @@ const Features = () => {
                 <div className="mt-20 mx-auto max-w-6xl px-4 grid gap-6 
                 grid-cols-1 
                 sm:grid-cols-2 
-                lg:grid-cols-3">
+                lg:grid-cols-3 lg:mx-8 lg:grid lg:gap-10">
 
     {/* Card 1 */}
     <div className="bg-[#F4F1FD] rounded-xl p-6 shadow-sm">
